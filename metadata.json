@@ -1,0 +1,6 @@
+{
+  "name": "Pavel Samuta's Podcast | Блог инженера Павла Самуты",
+  "description": "Официальный каталог платформ подкаста «Pavel Samuta 's Podcast | Блог инженера Павла Самуты»: 19 международных, российских и специализированных аудиосервисов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
